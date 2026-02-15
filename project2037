@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For The People | Fighting Child Hunger</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f8fafc;
+    color: #1f2937;
+}
+
+header {
+    background: linear-gradient(to right, #1e3a8a, #2563eb);
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: white;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    background: #16a34a;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.section {
+    padding: 80px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section h3 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.grid {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 300px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.donate {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+footer {
+    background: #111827;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>For The People</h1>
+    <nav>
+        <a href="#mission">Mission</a>
+        <a href="#programs">Programs</a>
+        <a href="#donate">Donate</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Every Child Deserves a Full Plate</h2>
+    <p>We fight child hunger by providing food support to children in need across America. Because kids are our future.</p>
+    <a href="#donate" class="button">Donate Now</a>
+</section>
+
+<section id="mission" class="section">
+    <h3>Our Mission</h3>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+        For The People is dedicated to ending child hunger by delivering nutritious food to underserved communities, partnering with schools, and organizing community food initiatives.
+    </p>
+</section>
+
+<section id="programs" class="section">
+    <h3>Our Programs</h3>
+    <div class="grid">
+        <div class="card">
+            <h4>Weekend Food Packs</h4>
+            <p>Ensuring children have meals when school cafeterias are closed.</p>
+        </div>
+        <div class="card">
+            <h4>School Partnerships</h4>
+            <p>Working directly with schools to identify and support at-risk students.</p>
+        </div>
+        <div class="card">
+            <h4>Community Food Drives</h4>
+            <p>Mobilizing local communities to donate and distribute food.</p>
+        </div>
+    </div>
+</section>
+
+<section id="donate" class="donate">
+    <h3>Make an Impact Today</h3>
+    <p>Your donation directly helps feed children in need.</p>
+    <a href="#" class="button">Donate Securely</a>
+</section>
+
+<footer>
+    <p>© 2026 For The People | Nonprofit Organization</p>
+</footer>
+
+</body>
+</html>
